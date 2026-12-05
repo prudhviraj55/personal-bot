@@ -1,0 +1,18 @@
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+*.db
+*.db-journal
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+
+# harness / org tooling (never publish)
+.aiforce*
+.aiforce_*.json
+.claude/
+.harness/
